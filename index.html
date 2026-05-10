@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feliz Día de la Madre</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <video autoplay muted loop id="video-background">
+        <source src="video corazonos.mp4" type="video/mp4">
+        Tu navegador no soporta videos.
+    </video>
+
+    <div class="album-container">
+        <div class="page active izq">
+            <div class="photo-frame"><img src="los 4.jpeg"></div>
+            <div class="text-card">
+                <h2>"Feliz día a la mujer más mentirosa del mundo"</h2>
+                <p>a la que me decía: 'pasa que no te voy a pegar'<br>
+                    Sí, a ti, mamá. Mamá, ahora soy yo el que te pide que no crezcas. Antes tú me decías: 'no crezcas tan rápido', mientras yo solo quería ser grande.</p>
+                <p class="signature">¡Te amo!</p>
+            </div>
+        </div>
+
+        <div class="page der">
+            <div class="photo-frame"><img src="mami 1.jpeg"></div>
+            <div class="text-card">
+                <h2></h2>
+                <p>Y ahora que crecí, te veo envejecer y es lo único que me da miedo en esta vida. Veo tus canas, veo que ya te cansas más rápido, veo que el tiempo pasa y tú sigues ahí para mí.</p>
+                <p class="signature"></p>
+            </div>
+        </div>
+
+        <div class="page izq">
+            <div class="photo-frame"><img src="mami 2.jpeg"></div>
+            <div class="text-card">
+                <h2></h2>
+                <p>Pero yo sé que el tiempo no perdona y me duele. Me duele saber que un día ya no voy a poder abrazarte. Me duele pensar que las conversaciones van a ser solo recuerdos.</p>
+                <p class="signature"></p>
+            </div>
+        </div>
+
+        <div class="page der">
+            <div class="photo-frame"><img src="mami 3.jpeg"></div>
+            <div class="text-card">
+                <h2>TE QUIERO MUCHO</h2>
+                <p>Ahora entiendo por qué querías que no creciera.</p>
+                <p class="signature">Feliz día Mami</p>
+            </div>
+        </div>
+
+        <div class="page izq">
+            <div class="photo-frame"><img src="mami 4.jpeg"></div>
+            <div class="text-card">
+                <h2>TE AMO MUCHO MAMI</h2>
+                <p>Gracias por ser el corazón de nuestra familia. <br> Gracias por dejarme ser tu hijo y perdonme por todas esas veces que te hice llorar mami te quiero mucho </p>
+                <p class="signature"></p>
+            </div>
+        </div>
+    </div>
+
+    <div class="controls">
+        <button onclick="changePage(-1)">Anterior</button>
+        <button onclick="changePage(1)">Siguiente</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,132 @@
+:root {
+            --primary-pink: #d63384;
+        }
+
+        body, html {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            height: 100%;
+            font-family: 'Segoe UI', sans-serif;
+            overflow: hidden;
+        }
+
+        /* VIDEO DE FONDO */
+        #video-background {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            z-index: -2;
+        }
+
+        /* Capa para suavizar el fondo y resaltar el contenido */
+        .overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(255, 255, 255, 0.1); /* Ajusta según el brillo de tu video */
+            z-index: -1;
+        }
+        .album-container {
+            position: relative;
+            width: 90%;
+            max-width: 850px;
+            height: 550px;
+            margin: 50px auto 0 auto;
+            z-index: 2;
+        }
+
+        .page {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            display: flex;
+            gap: 30px;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            transition: all 0.6s ease-in-out;
+            pointer-events: none;
+        }
+
+        .page.active {
+            opacity: 1;
+            pointer-events: all;
+        }
+
+        /* CUADRO DE FOTO: Borde delgado y curvo */
+        .photo-frame {
+            background: white;
+            padding: 6px;
+            border-radius: 20px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.3);
+            transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            cursor: zoom-in;
+        }
+
+        /* EFECTO ZOOM AL TOCAR */
+        .photo-frame:active {
+            transform: scale(1.4);
+            z-index: 100;
+        }
+
+        .photo-frame img {
+            display: block;
+            width: 240px; /* Tamaño un poco más pequeño */
+            height: auto;
+            border-radius: 15px;
+        }
+
+        /* TARJETA DE TEXTO */
+        .text-card {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 30px;
+            border-radius: 30px;
+            width: 300px;
+            text-align: center;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+
+        .text-card h2 { color: var(--primary-pink); margin: 0; }
+        .signature { font-weight: bold; color: var(--primary-pink); display: block; margin-top: 15px; }
+
+        /* POSICIONAMIENTO */
+        .izq { flex-direction: row; }
+        .der { flex-direction: row-reverse; }
+
+        .controls {
+            position: relative;
+            margin-top: 20px;
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            z-index: 3;
+        }
+
+        button {
+            background: var(--primary-pink);
+            border: none;
+            padding: 12px 30px;
+            border-radius: 50px;
+            font-weight: bold;
+            color: white;
+            cursor: pointer;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+            transition: 0.3s;
+        }
+
+        button:hover {
+            transform: scale(1.05);
+            background: #b0246b;
+        }
+
+        @media (max-width: 700px) {
+            .page { flex-direction: column !important; height: auto; }
+            .album-container { height: 600px; }
+            .photo-frame img { width: 200px; }
+        }
